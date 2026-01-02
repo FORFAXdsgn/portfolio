@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Заполнить бриф</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="form-page">
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+
+  <div class="form-container">
+    <a href="index.html" class="close-btn">&times;</a>
+
+    <div class="form-header">
+      <div class="badge-dark">Расскажите о своей задаче</div>
+    </div>
+
+    <form class="brief-form">
+      <input type="text" placeholder="Ваше имя" class="form-input">
+      <input type="text" placeholder="Telegram, whatsapp или email" class="form-input">
+      <input type="text" placeholder="Ссылка на сайт или соцсети" class="form-input">
+      
+      <div class="select-wrapper">
+        <select class="form-input select-custom">
+          <option value="" disabled selected>Тип проекта</option>
+          <option value="site">сайт</option>
+          <option value="landing">лендинг</option>
+          <option value="redesign">редизайн</option>
+        </select>
+      </div>
+
+      <textarea placeholder="Подробное описание задачи" class="form-input form-textarea"></textarea>
+
+      <button type="submit" class="submit-btn">ОТПРАВИТЬ БРИФ</button>
+    </form>
+  </div>
+</body>
+</html>
